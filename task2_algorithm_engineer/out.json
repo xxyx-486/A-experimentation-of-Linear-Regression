@@ -1,0 +1,242 @@
+{
+  "setup": {
+    "n_train": 353,
+    "n_test": 89,
+    "n_features": 10,
+    "j_star": 2868.549702835578,
+    "lambda_max_G": 3.9688107752840325,
+    "lr_crit": 0.2519646454871444
+  },
+  "A_standardized_lr": {
+    "0.001": {
+      "final_loss": 2903.411487140243,
+      "final_test_mse": 2873.4942845708965,
+      "r2_test": 0.4576421323954284,
+      "epoch_to_j_star": 973,
+      "time": 0.08074469999974099,
+      "diverged": false
+    },
+    "0.01": {
+      "final_loss": 2886.637912614116,
+      "final_test_mse": 2886.089329988623,
+      "r2_test": 0.4552648797202379,
+      "epoch_to_j_star": 96,
+      "time": 0.08983829999942827,
+      "diverged": false
+    },
+    "0.1": {
+      "final_loss": 2868.6727256944623,
+      "final_test_mse": 2898.124401959338,
+      "r2_test": 0.45299331927010833,
+      "epoch_to_j_star": 8,
+      "time": 0.089274299999488,
+      "diverged": false
+    }
+  },
+  "B_raw_lr": {
+    "0.001": {
+      "final_loss": null,
+      "diverged": true,
+      "diverged_at": 7
+    },
+    "0.01": {
+      "final_loss": null,
+      "diverged": true,
+      "diverged_at": 5
+    },
+    "0.1": {
+      "final_loss": null,
+      "diverged": true,
+      "diverged_at": 3
+    }
+  },
+  "C_boundary": {
+    "records": [
+      {
+        "lr": 0.05,
+        "diverged": false,
+        "diverged_at": null,
+        "min_loss": 2871.979126757917
+      },
+      {
+        "lr": 0.15,
+        "diverged": false,
+        "diverged_at": null,
+        "min_loss": 2868.590165294228
+      },
+      {
+        "lr": 0.2,
+        "diverged": false,
+        "diverged_at": null,
+        "min_loss": 2868.554084393588
+      },
+      {
+        "lr": 0.24,
+        "diverged": false,
+        "diverged_at": null,
+        "min_loss": 2868.550441836966
+      },
+      {
+        "lr": 0.25,
+        "diverged": false,
+        "diverged_at": null,
+        "min_loss": 2868.5501763244997
+      },
+      {
+        "lr": 0.26,
+        "diverged": true,
+        "diverged_at": 968,
+        "min_loss": 5242.363133091216
+      },
+      {
+        "lr": 0.28,
+        "diverged": true,
+        "diverged_at": 298,
+        "min_loss": 5868.972897031234
+      },
+      {
+        "lr": 0.3,
+        "diverged": true,
+        "diverged_at": 185,
+        "min_loss": 6594.263559994481
+      },
+      {
+        "lr": 0.5,
+        "diverged": true,
+        "diverged_at": 55,
+        "min_loss": 19274.619635904422
+      },
+      {
+        "lr": 1.0,
+        "diverged": true,
+        "diverged_at": 30,
+        "min_loss": 94148.40314834107
+      }
+    ],
+    "first_diverged": 0.26
+  },
+  "D_variants": {
+    "批量 BGD": {
+      "lr": 0.1,
+      "time": 0.016573500000231434,
+      "updates": 300,
+      "train_mse": 2878.9339094998577,
+      "test_mse": 2887.502258336211,
+      "test_mse_std": 2.033691978340166e-13,
+      "epoch_to_j_star": 18
+    },
+    "随机 SGD": {
+      "lr": 0.001,
+      "time": 1.6864934400000493,
+      "updates": 105900,
+      "train_mse": 2870.879897485027,
+      "test_mse": 2898.74645403863,
+      "test_mse_std": 14.9596539349083,
+      "epoch_to_j_star": 15
+    },
+    "小批量 MBGD": {
+      "lr": 0.001,
+      "time": 0.06609040000003005,
+      "updates": 3600,
+      "train_mse": 2899.3984650025545,
+      "test_mse": 2889.022105033908,
+      "test_mse_std": 8.481462738513567,
+      "epoch_to_j_star": 93
+    }
+  },
+  "D_sweep": {
+    "批量 BGD": [
+      {
+        "lr": 0.001,
+        "diverged": false,
+        "train_mse": 3275.9769270821653,
+        "train_mse_std": 0.0,
+        "test_mse": 2993.5929752424026,
+        "test_mse_std": 5.752149554916067e-13,
+        "time": 0.016824519999863695,
+        "updates": 300
+      },
+      {
+        "lr": 0.01,
+        "diverged": false,
+        "train_mse": 2896.87214653862,
+        "train_mse_std": 0.0,
+        "test_mse": 2883.0873844951084,
+        "test_mse_std": 2.8760747774580335e-13,
+        "time": 0.016685460000189778,
+        "updates": 300
+      },
+      {
+        "lr": 0.1,
+        "diverged": false,
+        "train_mse": 2878.9339094998577,
+        "train_mse_std": 0.0,
+        "test_mse": 2887.502258336211,
+        "test_mse_std": 2.033691978340166e-13,
+        "time": 0.016573500000231434,
+        "updates": 300
+      }
+    ],
+    "随机 SGD": [
+      {
+        "lr": 0.001,
+        "diverged": false,
+        "train_mse": 2870.879897485027,
+        "train_mse_std": 0.5158682740893077,
+        "test_mse": 2898.74645403863,
+        "test_mse_std": 14.9596539349083,
+        "time": 1.6864934400000493,
+        "updates": 105900
+      },
+      {
+        "lr": 0.01,
+        "diverged": false,
+        "train_mse": 3058.4136638303303,
+        "train_mse_std": 93.81282351587795,
+        "test_mse": 3159.1032544615873,
+        "test_mse_std": 269.1379253889054,
+        "time": 1.6072271200000614,
+        "updates": 105900
+      },
+      {
+        "lr": 0.1,
+        "diverged": true,
+        "train_mse": null,
+        "test_mse": null,
+        "time": null
+      }
+    ],
+    "小批量 MBGD": [
+      {
+        "lr": 0.001,
+        "diverged": false,
+        "train_mse": 2899.3984650025545,
+        "train_mse_std": 2.011682218111745,
+        "test_mse": 2889.022105033908,
+        "test_mse_std": 8.481462738513567,
+        "time": 0.06609040000003005,
+        "updates": 3600
+      },
+      {
+        "lr": 0.01,
+        "diverged": false,
+        "train_mse": 2922.817418337393,
+        "train_mse_std": 24.856763164096826,
+        "test_mse": 2941.836429639869,
+        "test_mse_std": 63.83164335115755,
+        "time": 0.07383007999978872,
+        "updates": 3600
+      },
+      {
+        "lr": 0.1,
+        "diverged": false,
+        "train_mse": 6753.640040556304,
+        "train_mse_std": 4742.602839522868,
+        "test_mse": 6705.496194975017,
+        "test_mse_std": 4858.880691465998,
+        "time": 0.07102815999987797,
+        "updates": 3600
+      }
+    ]
+  }
+}

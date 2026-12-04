@@ -1,0 +1,335 @@
+{
+  "diabetes": {
+    "profile": {
+      "n_rows": 442,
+      "n_cols": 11,
+      "n_features": 10,
+      "missing_total": 0,
+      "duplicated_rows": 0,
+      "columns": [
+        {
+          "column": "age",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 19.0,
+          "mean": 48.51809954751131,
+          "max": 79.0,
+          "std": 13.109027822041092
+        },
+        {
+          "column": "sex",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 1.0,
+          "mean": 1.4683257918552035,
+          "max": 2.0,
+          "std": 0.4995611704353544
+        },
+        {
+          "column": "bmi",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 18.0,
+          "mean": 26.37579185520362,
+          "max": 42.2,
+          "std": 4.4181215606157735
+        },
+        {
+          "column": "bp",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 62.0,
+          "mean": 94.64701357466062,
+          "max": 133.0,
+          "std": 13.831283419782999
+        },
+        {
+          "column": "s1",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 97.0,
+          "mean": 189.14027149321268,
+          "max": 301.0,
+          "std": 34.60805167504306
+        },
+        {
+          "column": "s2",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 41.6,
+          "mean": 115.43914027149322,
+          "max": 242.4,
+          "std": 30.413080969276546
+        },
+        {
+          "column": "s3",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 22.0,
+          "mean": 49.78846153846154,
+          "max": 99.0,
+          "std": 12.934202154863327
+        },
+        {
+          "column": "s4",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 2.0,
+          "mean": 4.070248868778281,
+          "max": 9.09,
+          "std": 1.2904498966082774
+        },
+        {
+          "column": "s5",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 3.2581,
+          "mean": 4.641410859728507,
+          "max": 6.107,
+          "std": 0.5223905610694907
+        },
+        {
+          "column": "s6",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 58.0,
+          "mean": 91.26018099547511,
+          "max": 124.0,
+          "std": 11.496334739334172
+        },
+        {
+          "column": "target",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 25.0,
+          "mean": 152.13348416289594,
+          "max": 346.0,
+          "std": 77.09300453299109
+        }
+      ]
+    },
+    "feature_meanings": {
+      "age": "年龄 age（单位：岁，标准化后为无量纲）",
+      "sex": "性别 sex（离散变量，标准化后为连续量）",
+      "bmi": "体重指数 bmi（体重 kg / 身高 m²）",
+      "bp": "平均动脉血压 bp（mmHg）",
+      "s1": "总血清胆固醇 tc（mg/dl）",
+      "s2": "低密度脂蛋白 ldl（mg/dl）",
+      "s3": "高密度脂蛋白 hdl（mg/dl）",
+      "s4": "总胆固醇 / HDL 比值 tch（无量纲）",
+      "s5": "血清甘油三酯的对数值 ltg（对数尺度）",
+      "s6": "血糖水平 glu（mg/dl）"
+    },
+    "target_meaning": "一年后疾病进展的定量指标（target，数值越大表示病情进展越严重）",
+    "zscore_check": {
+      "mean_abs_max_after": 4.689561961482279e-15,
+      "std_min_after": 0.9999999999999992,
+      "std_max_after": 1.0000000000000009,
+      "raw_value_range": [
+        1.0,
+        301.0
+      ]
+    },
+    "target_stats": {
+      "min": 25.0,
+      "mean": 152.13348416289594,
+      "max": 346.0,
+      "std": 77.09300453299109
+    },
+    "corr_with_target": {
+      "age": 0.1879,
+      "sex": 0.0431,
+      "bmi": 0.5865,
+      "bp": 0.4415,
+      "s1": 0.212,
+      "s2": 0.1741,
+      "s3": -0.3948,
+      "s4": 0.4305,
+      "s5": 0.5659,
+      "s6": 0.3825
+    }
+  },
+  "boston": {
+    "profile": {
+      "n_rows": 506,
+      "n_cols": 14,
+      "n_features": 13,
+      "missing_total": 0,
+      "duplicated_rows": 0,
+      "columns": [
+        {
+          "column": "crim",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 0.00632,
+          "mean": 3.613523557312254,
+          "max": 88.9762,
+          "std": 8.60154510533249
+        },
+        {
+          "column": "zn",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 0.0,
+          "mean": 11.363636363636363,
+          "max": 100.0,
+          "std": 23.32245299451514
+        },
+        {
+          "column": "indus",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 0.46,
+          "mean": 11.13677865612648,
+          "max": 27.74,
+          "std": 6.860352940897585
+        },
+        {
+          "column": "chas",
+          "dtype": "int64",
+          "missing": 0,
+          "min": 0.0,
+          "mean": 0.0691699604743083,
+          "max": 1.0,
+          "std": 0.25399404134041037
+        },
+        {
+          "column": "nox",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 0.385,
+          "mean": 0.5546950592885376,
+          "max": 0.871,
+          "std": 0.11587767566755595
+        },
+        {
+          "column": "rm",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 3.561,
+          "mean": 6.284634387351779,
+          "max": 8.78,
+          "std": 0.7026171434153233
+        },
+        {
+          "column": "age",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 2.9,
+          "mean": 68.57490118577076,
+          "max": 100.0,
+          "std": 28.148861406903617
+        },
+        {
+          "column": "dis",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 1.1296,
+          "mean": 3.795042687747036,
+          "max": 12.1265,
+          "std": 2.105710126627611
+        },
+        {
+          "column": "rad",
+          "dtype": "int64",
+          "missing": 0,
+          "min": 1.0,
+          "mean": 9.549407114624506,
+          "max": 24.0,
+          "std": 8.707259384239366
+        },
+        {
+          "column": "tax",
+          "dtype": "int64",
+          "missing": 0,
+          "min": 187.0,
+          "mean": 408.2371541501976,
+          "max": 711.0,
+          "std": 168.53711605495903
+        },
+        {
+          "column": "ptratio",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 12.6,
+          "mean": 18.455533596837945,
+          "max": 22.0,
+          "std": 2.1649455237144406
+        },
+        {
+          "column": "b",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 0.32,
+          "mean": 356.6740316205534,
+          "max": 396.9,
+          "std": 91.29486438415783
+        },
+        {
+          "column": "lstat",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 1.73,
+          "mean": 12.653063241106722,
+          "max": 37.97,
+          "std": 7.141061511348571
+        },
+        {
+          "column": "medv",
+          "dtype": "float64",
+          "missing": 0,
+          "min": 5.0,
+          "mean": 22.532806324110677,
+          "max": 50.0,
+          "std": 9.197104087379818
+        }
+      ]
+    },
+    "feature_meanings": {
+      "crim": "城镇人均犯罪率（per capita crime rate by town）",
+      "zn": "住宅用地占比：单块面积 > 25000 平方英尺的地块占城镇住宅用地比例",
+      "indus": "城镇非零售商业用地（工业/商业）面积比例",
+      "chas": "是否临查尔斯河（虚拟变量：1 = 临河，0 = 不临河）",
+      "nox": "一氧化氮浓度（每千万分比，pphm）",
+      "rm": "每栋住宅的平均房间数",
+      "age": "1940 年以前建成的自住房屋占比",
+      "dis": "到波士顿 5 个就业中心的加权距离",
+      "rad": "放射状公路可达性指数（1-24）",
+      "tax": "每 $10,000 房产的全额财产税率",
+      "ptratio": "城镇师生比（pupil-teacher ratio）",
+      "b": "1000(Bk - 0.63)²，Bk 为城镇黑人居民比例（历史变量，敏感性来源）",
+      "lstat": "低收入人群（lower status）占人口比例（%）"
+    },
+    "target_meaning": "medv：自住房屋中位数价格（千美元），目标变量",
+    "zscore_check": {
+      "mean_abs_max_after": 7.442443674957572e-16,
+      "std_min_after": 0.9999999999999997,
+      "std_max_after": 1.0000000000000002,
+      "raw_value_range": [
+        0.0,
+        711.0
+      ]
+    },
+    "target_stats": {
+      "min": 5.0,
+      "mean": 22.532806324110677,
+      "max": 50.0,
+      "std": 9.197104087379818
+    },
+    "corr_with_target": {
+      "crim": -0.3883,
+      "zn": 0.3604,
+      "indus": -0.4837,
+      "chas": 0.1753,
+      "nox": -0.4273,
+      "rm": 0.6954,
+      "age": -0.377,
+      "dis": 0.2499,
+      "rad": -0.3816,
+      "tax": -0.4685,
+      "ptratio": -0.5078,
+      "b": 0.3335,
+      "lstat": -0.7377
+    }
+  }
+}
